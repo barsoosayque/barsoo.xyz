@@ -43,8 +43,6 @@ body {
   background-position: center;
   image-rendering: pixelated;
   image-rendering: crisp-edges;
-  transform: scale(1.05);
-  will-change: transform;
   pointer-events: none;
 }
 
